@@ -1,0 +1,19 @@
+{
+  "_note": "Example brand. Replace colours, font, sections and logo with Angela's group's own choices before building. Hex without #.",
+  "group": "Angela's group",
+  "font": "Avenir Next LT Pro",
+  "colors": {
+    "BG": "FFFFFF",
+    "BAR": "1F3A5F",
+    "INK": "16263D",
+    "ACC": "2E6F95",
+    "HI": "F2B134",
+    "SOFT": "DCE6EE",
+    "PANEL": "F4F1EA",
+    "WHITE": "FFFFFF"
+  },
+  "sections": ["Introduction", "Proposal", "Marketing Plan", "Financial Analysis", "Appendix"],
+  "logo": null,
+  "tracker": "stops",
+  "sizes": { "title": 36, "body_min": 20, "chart_min": 18, "page_number": 18, "tracker": 16 }
+}

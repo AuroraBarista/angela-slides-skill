@@ -1,0 +1,6 @@
+interface:
+  display_name: "Angela Slides"
+  short_description: "Template, build, port, check and render Angela's group's McIntire deck"
+  default_prompt: "Use $angela-slides to set up Angela's group's slide template."
+policy:
+  allow_implicit_invocation: true
